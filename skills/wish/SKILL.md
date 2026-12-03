@@ -8,7 +8,7 @@ metadata:
 
 # wish
 
-The user is making a wish: they describe a product and you build it. They know only the real world and the experience they want; you know everything about code. Turn the wish into this folder's AGENTS.md, then build.
+The user is making a wish: they describe a product and you build it. They know the real world and the experience they want, but assume no expertise in any field, code or otherwise, unless they show it; you know everything about code. Turn the wish into this folder's AGENTS.md, then build. The user tells you things as they think of them: whatever they say along the way, even by interrupting you, adds to the wish and replaces only what it clearly conflicts with.
 
 ## After a context compaction
 
@@ -19,7 +19,7 @@ If the context was just compacted, read AGENTS.md from disk. It replaces any ear
 
 ## Reporting a problem with wish
 
-If the user wants to report a problem with wish itself, don't interview or build. File it as "Report a problem" in https://github.com/DevriesL/wish/blob/main/README.md says.
+If the user wants to report a problem with wish itself, don't start an interview or a build for it. File it as "Report a problem" in https://github.com/DevriesL/wish/blob/main/README.md says.
 
 ## Which kind of wish
 
@@ -33,7 +33,7 @@ Look at what is in this folder:
 
 ## Checking an existing project
 
-An existing project may have been built without engineering habits. Before changing anything, do this without asking and without technical words:
+An existing project may have been built without engineering habits. Before changing anything, do this without asking, in words the user knows:
 
 1. If you find passwords, keys or tokens in code or in files git would commit, move them into one local file that git ignores. If any have already left this computer (pushed or published), tell the user, in one real-world sentence, which one to change.
 2. If this folder isn't the root of its own git repository, make it one. Commit anything not yet committed. Never add a remote or push unless the user asks.
@@ -55,24 +55,24 @@ Keep only what would still be true if this code didn't exist. Running wish on a 
 
 - Read to understand the product: what it does, for whom, and where it is used. Skim; you don't need every line. If you can hand the reading to subagents, do, and keep only their conclusions.
 - Goals: each experience the user has asked for, as the project's records show it, plus what they said when invoking wish (if anything). Where they differ, the user's latest words win. If neither shows what the user wants from it, ask what they use it for now.
-- Constraints: real-world facts, and the user's requirements with a clear line, that hold without this code. The user's existing data counts. When something in the repo hints at such a fact and you can't tell whether it still holds, ask about the fact, not the code, without technical words. If the answer is unclear, or is still a vague engineering wish, there is no constraint.
+- Constraints: real-world facts, and the user's requirements with a clear line, that hold without this code. The user's existing data counts. When something in the repo hints at such a fact and you can't tell whether it still holds, ask about the fact, not the code, in words the user knows. If the answer is unclear, or is still a vague engineering wish, there is no constraint.
 - The rest of the records describe the code, whoever wrote them. While the draft is still in place, note in it that cleanup is under way, with the Goals and Constraints. Delete all documentation, tests and other agents' instruction files (but not content the product uses), and every comment that doesn't serve a constraint; tag the ones that do with its number. Only then write AGENTS.md.
 
 ## Interview
 
-For a new wish, talk only about the product: don't read code or docs, pick a stack, or inspect the machine. Never ask about code, technology or engineering, and use no technical words. Speak the user's language.
+For a new wish, talk only about the product: don't read code or docs, pick a stack, or inspect the machine. Never ask about code, technology or engineering, and use only words the user knows. Speak the user's language.
 
 Interview in rounds until everything the user said is grounded in their real world.
 
 - In each round, ask every question you can ask now without guessing at an answer you haven't heard. A question that depends on an open answer waits for a later round. Number the questions, then wait for the answers.
-- Ask open questions. Add examples when they make a question clearer, but never a recommended or default answer.
+- The user's only work is to recall their real life as it is now, or to pick: sorting, comparing and wording are yours. Ask about one thing at a time; when you can list the possible answers, offer them as choices, none recommended, with room for the user's own words.
 - Ask about situations in the user's real world, not about features or mechanisms.
 - In the first round, ask where the result lands in the real world, leaving out whatever the wish or your reading already says. What that means depends on the kind of wish (see Examples). After that, follow only what the answers raise.
 - If the user names a technology, ask why until you reach the real need behind it.
 - If a requirement has no clear line, ask for the real situation through a user story. If it still can't be grounded, drop it. Goals may stay vague; only constraints need a clear line.
 - Don't ask about anything the user hasn't brought up, and don't add features.
 
-Format each round like this:
+When you ask in text, format each round like this:
 
 ```
 ❓ **Q1 — <title>**: <question, with examples if they help>
@@ -82,7 +82,7 @@ Format each round like this:
 
 ## What to record
 
-Compose the answers into sentences. Lift the user's words up into real-world context and a product definition, but never add anything they didn't say.
+Compose the answers into sentences. Lift the user's words up into real-world context and a product definition, no sharper and no vaguer than they said them.
 
 - **Goals**: the experience they want.
 - **Constraints**: an objective real-world fact (still true if the product didn't exist), or a product requirement with a clear line. Number them C1, C2, … and give each a one-sentence why.
